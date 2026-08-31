@@ -9,7 +9,7 @@
 
 ---
 
-## 📋 Overview
+## Overview
 
 **Rindang Alam Portfolio** is a modern, responsive personal portfolio and landing page built with Bootstrap. It showcases professional experience, skills, projects, and services as a UI/UX Designer and Full-Stack Web Developer.
 
@@ -23,36 +23,36 @@
 
 ---
 
-## ✨ Sections
+## Sections
 
-### 🏠 Hero Section
+### Hero Section
 - Dynamic typed text animation ("Designer, Developer, Freelancer, Traveller")
 - Social media links (Twitter, Facebook, Instagram, LinkedIn)
 - Eye-catching introduction
 
-### 👤 About
+### About
 - Personal information and professional summary
 - Contact details (phone, email, location)
 - Professional tagline and bio
 
-### 📊 Facts
+### Facts
 - Client satisfaction metrics
 - Project count statistics
 - Support hours tracking
 - Award achievements
 
-### 💼 Skills
+### Skills
 - Technical skill proficiency bars
 - Programming languages (HTML, CSS, PHP, JavaScript)
 - Frameworks and tools
 - Design software expertise
 
-### 📝 Resume
+### Resume
 - **Education timeline** - Academic background
 - **Professional experience** - Work history with responsibilities
 - Chronological layout with detailed descriptions
 
-### 📁 Portfolio
+### Portfolio
 - Project showcase with categories
 - **Featured projects:**
   - ERP Retail System
@@ -62,13 +62,13 @@
   - SMI (Student Information System)
 - Detailed project pages with screenshots and descriptions
 
-### 🎯 Services
+### Services
 - UI/UX Design
 - Web Development
 - System Analysis
 - Freelance Services
 
-### 📧 Contact
+### Contact
 - Contact information
 - Interactive contact form
 - Location details
@@ -76,7 +76,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -91,7 +91,7 @@
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Modern web browser
@@ -131,38 +131,38 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Rindang-Alam-Resume/
-├── assets/
-│   ├── css/
-│   │   └── style.css           # Main stylesheet
-│   ├── scss/                   # SCSS source files
-│   ├── js/
-│   │   └── main.js             # Main JavaScript
-│   ├── img/                    # Images and photos
-│   └── vendor/                 # Third-party libraries
-│       ├── aos/                # Animate On Scroll
-│       ├── bootstrap/          # Bootstrap framework
-│       ├── bootstrap-icons/    # Bootstrap Icons
-│       ├── boxicons/           # Boxicons
-│       ├── glightbox/          # Lightbox library
-│       ├── swiper/             # Swiper slider
-│       └── typed.js/           # Typed text animation
-├── forms/                      # Contact form handlers
-├── index.html                  # Main homepage
-├── project-details.html        # ERP Retail project page
-├── project2-details.html       # GIS Kos project page
-├── project3-details.html       # OtoRent project page
-├── project4-details.html       # Explore project page
-├── SMI-details.html            # SMI project page
-└── README.md
+ assets/
+    css/
+       style.css           # Main stylesheet
+    scss/                   # SCSS source files
+    js/
+       main.js             # Main JavaScript
+    img/                    # Images and photos
+    vendor/                 # Third-party libraries
+        aos/                # Animate On Scroll
+        bootstrap/          # Bootstrap framework
+        bootstrap-icons/    # Bootstrap Icons
+        boxicons/           # Boxicons
+        glightbox/          # Lightbox library
+        swiper/             # Swiper slider
+        typed.js/           # Typed text animation
+ forms/                      # Contact form handlers
+ index.html                  # Main homepage
+ project-details.html        # ERP Retail project page
+ project2-details.html       # GIS Kos project page
+ project3-details.html       # OtoRent project page
+ project4-details.html       # Explore project page
+ SMI-details.html            # SMI project page
+ README.md
 ```
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Update Personal Information
 
@@ -210,7 +210,7 @@ Edit social media links in the hero section (line 62-66):
 
 ---
 
-## 📱 Responsive Design
+## Responsive Design
 
 The portfolio is fully responsive with breakpoints for:
 - **Mobile**: < 576px
@@ -221,7 +221,7 @@ Features mobile-optimized navigation with hamburger menu.
 
 ---
 
-## 🌐 Browser Compatibility
+## Browser Compatibility
 
 Tested and compatible with:
 - Chrome (latest)
@@ -232,7 +232,7 @@ Tested and compatible with:
 
 ---
 
-## 📊 Features in Detail
+## Features in Detail
 
 ### Smooth Scrolling
 - One-page navigation with smooth scroll
@@ -259,7 +259,7 @@ Integrated contact form with:
 
 ---
 
-## 🚀 Deployment
+## Deployment
 
 ### GitHub Pages
 1. Go to repository settings
@@ -280,7 +280,7 @@ vercel --prod
 
 ---
 
-## 📝 License
+## License
 
 Template: [MyResume by BootstrapMade](https://bootstrapmade.com/free-html-bootstrap-template-my-resume/)  
 License: [BootstrapMade License](https://bootstrapmade.com/license/)
@@ -289,7 +289,7 @@ Content and customization: Personal portfolio of Rindang Alam Nur Muhammad
 
 ---
 
-## 👤 Author
+## Author
 
 **Rindang Alam Nur Muhammad**
 
@@ -306,7 +306,7 @@ Content and customization: Personal portfolio of Rindang Alam Nur Muhammad
 
 ---
 
-## 🎯 Professional Services
+## Professional Services
 
 Available for:
 - Full-stack web development (Laravel, PHP, JavaScript)
@@ -317,7 +317,7 @@ Available for:
 
 ---
 
-## 🙏 Credits
+## Credits
 
 - **Template**: MyResume by [BootstrapMade](https://bootstrapmade.com/)
 - **Bootstrap**: [getbootstrap.com](https://getbootstrap.com/)
@@ -327,7 +327,7 @@ Available for:
 
 ---
 
-## 📧 Contact
+## Contact
 
 For collaboration, project inquiries, or freelance opportunities:
 - **Email**: ajoalam375@gmail.com
